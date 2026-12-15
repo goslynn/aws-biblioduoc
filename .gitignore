@@ -35,3 +35,8 @@ aws/.local/
 aws/.env
 *.log
 .DS_Store
+
+# ---- Eclipse ----
+.project
+.classpath
+.settings/
